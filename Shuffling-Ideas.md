@@ -39,13 +39,13 @@ Define composition operations across decks and a mathematical-like notation for 
       deck1 - deck2 = < card1       card3       card5 card4 card5       >
 
 
-- multiplication by an integer: create a new deck with `n` replicas of the original one, same as summing things `n` times consistently with the usual definition of sum
+- replication by an integer: create a new deck with `n` replicas of the original one, same as summing things `n` times consistently with the usual definition of sum. Assimilated to the `x` operator in Perl:
 
-      deck * 3
+      deck x 3
 
-- repetition by an integer: apply the operations `n` times. When applied to a plain deck it is the same as multiplication; when applied to a more complex operation it repeats the operation `n` times collecting the results (which might differ from call to call).
+- iteration by an integer: apply the operations `n` times. When applied to a plain deck it is the same as multiplication; when applied to a more complex operation it repeats the operation `n` times collecting the results (which might differ from call to call).
 
-      deck x 2
+      deck * 2
 
 - integers might be substituted by random integer-drawing expressions like this:
 
