@@ -63,16 +63,17 @@ Possible uses:
 
 - deal 5 dice: define a dice having `6` cards (or whatever number of faces your die has) and write:
 
-      dice%[0] x 5
+      dice%[0] * 5
 
 - transform a *French* deck:
 
                  0  1      6  7  8  9   10 11 12 13     50 51
       french = < 1H 2H ... 7H 8H 9H 10H JH QH KH 1D ... QS KS >
 
-   into an *Italian* one, in two possible ways:
+   into an *Italian* one, in a few possible ways:
 
       french[0..6] + french[10..19] + french[23..32] + french[36..45] + french[49..51]
+      french[0..6, 10..19, 23..32, 35..45, 49..51]
       french - french[7..9] - french[20..22] - french[33..35] - french[46..48]
 
    the latter being what you would *actually* do on a real deck of cards
