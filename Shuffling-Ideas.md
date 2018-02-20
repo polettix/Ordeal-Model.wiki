@@ -1,5 +1,7 @@
 # Ideas
 
+NOTE: in the following, a `deck` is actually a `shuffle`.
+
 Define composition operations across decks and a mathematical-like notation for these operations. In this notation, a deck is identified by a `name`, like `dice` or `french_clubs`. Possible operations (all output a deck):
 
 - shuffle: unary operator, generates a shuffled version of the original deck
